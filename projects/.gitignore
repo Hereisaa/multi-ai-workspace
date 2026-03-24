@@ -1,0 +1,3 @@
+# Ignore all project contents, keep the directory
+*
+!.gitignore

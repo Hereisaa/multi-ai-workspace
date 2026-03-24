@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "AfterAgent": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "pwsh -NoProfile -File .gemini/hooks/notify-done.ps1"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+# ============================================================
+# Junction directories (recreated by scripts/setup/setup.ps1)
+# ============================================================
+.claude/agents/
+.claude/commands/
+.claude/hooks/
+.claude/rules/
+.claude/skills/
+.gemini/agents/
+.gemini/commands/
+.gemini/hooks/
+.gemini/rules/
+.gemini/skills/
+.cursor/rules/
+
+# ============================================================
+# Personal / local config
+# ============================================================
+.claude/settings.local.json
+.claude/memory/
+
+# ============================================================
+# Common
+# ============================================================
+node_modules/
+.env
+.env.*
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
